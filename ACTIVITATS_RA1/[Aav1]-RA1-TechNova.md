@@ -135,7 +135,7 @@ Finalment, RRHH podria tenir centralitzades les dades dels treballadors, les abs
      
     [ ] IaaS  
     [ ] PaaS  
-    [ ] SaaS  
+    [x] SaaS  
    
 
 **Justificació**: 
@@ -143,10 +143,10 @@ Finalment, RRHH podria tenir centralitzades les dades dels treballadors, les abs
 2. Quina arquitectura d’ERP seria més adequada?  
      
     [ ] ERP de 2 capes (client-servidor)  
-    [ ] ERP de 3 capes (presentació, lògica, dades)  
+    [x] ERP de 3 capes (presentació, lògica, dades)  
    
 
-**Justificació**: 
+**Justificació**: He escollit 3-tier perquè separa la presentació, la lògica i les dades, fent que sigui més fàcil de mantenir.
 
 ---
 
@@ -154,17 +154,17 @@ Finalment, RRHH podria tenir centralitzades les dades dels treballadors, les abs
 
 1. És necessari implantar un ERP complet?
 
-    [ ] Sí  
+    [x] Sí  
     [ ] No
 
-**Justificació**: 
+**Justificació**: és necessari perquè els problemes afecten diferents departaments i l'ERP permet integrar-los.
 
 2. Seria suficient implantar només un CRM?
 
  	[ ] Sí  
- 	[ ] No
+ 	[x] No
 
-**Justificació**: 
+**Justificació**: CRM ajudaria sobretot amb els clients i les vendes, però no solucionaria els problemes de RRHH, Administració o Desenvolupament.
 
 ---
 
@@ -173,15 +173,15 @@ Finalment, RRHH podria tenir centralitzades les dades dels treballadors, les abs
 
 1. Quin impacte tindria l’ERP en la cultura de l’empresa? 
 
-**Resposta:** 
+**Resposta:** Els treballadors hauran d'acostumar-se a una nova manera de treballar i compartir la informació.
    
 2. Quines resistències podrien sorgir i com es podrien gestionar?  
 
-**Resposta:** 
+**Resposta:** Alguns treballadors poden preferir les eines que ja coneixen. Per això seria important fer formació.
   
 3. Com justificaries la inversió davant la direcció?  
 
-**Resposta:** 
+**Resposta:** Al principi costa diners, però pot ajudar a reduir errors i feina manual a llarg termini.
   
 ---
 
@@ -190,49 +190,49 @@ Finalment, RRHH podria tenir centralitzades les dades dels treballadors, les abs
 1. Quin indicador reflecteix millor la millora en la gestió de factures després d’implantar l’ERP?  
      
     [ ] Nombre de clients nous al mes  
-    [ ] Reducció d’errors en facturació (%)  
+    [x] Reducció d’errors en facturació (%)  
     [ ] Temps mitjà de resposta a xarxes socials  
     [ ] Nombre de campanyes actives  
    
 
-**Justificació**: 
+**Justificació**: Per evitar problemes amb els clients.
 
 2. Si l’ERP connecta Vendes amb Desenvolupament, quin KPI seria més útil per mesurar-ne l’impacte?  
      
-    [ ] Projectes lliurats a temps (%)  
+    [x] Projectes lliurats a temps (%)  
     [ ] Nombre de reunions internes  
     [ ] Taxa de conversió de leads  
     [ ] Cost mitjà per campanya  
    
 
-**Justificació**: 
+**Justificació**: Per controlar millor els projectes.
 
 3. Quin indicador ajuda a avaluar si RRHH gestiona millor les absències després de l’ERP?  
      
-    [ ] Absències registrades correctament (%)  
+    [x] Absències registrades correctament (%)  
     [ ] Nombre d’empleats contractats  
     [ ] Temps mitjà de formació per empleat  
     [ ] Cost mensual de nòmines  
    
 
-**Justificació**: 
+**Justificació**: Per tenir la informació més controlada.
 
 4. Quin KPI reflecteix millor l’eficiència comercial després d’integrar CRM i ERP?  
      
-    [ ] Taxa de conversió de clients (%)  
+    [x] Taxa de conversió de clients (%)  
     [ ] Nombre de correus enviats  
     [ ] Temps mitjà de càrrega del web  
     [ ] Nombre d’incidències tècniques  
    
 
-**Justificació**: 
+**Justificació**: Per millorar les vendes.
 
 5. Quin indicador seria útil per justificar la inversió davant la direcció?  
      
-    [ ] Reducció d’errors, millora en lliuraments i augment de conversió  
+    [x] Reducció d’errors, millora en lliuraments i augment de conversió  
     [ ] Nombre d’empleats que utilitzen l’ERP  
     [ ] Quantitat de mòduls contractats  
     [ ] Temps dedicat a formació  
    
 
-**Justificació**: 
+**Justificació**: Perquè l'empresa sigui més eficient.
